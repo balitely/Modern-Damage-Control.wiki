@@ -17,8 +17,4 @@ Wiki 导航 / Navigation
 - [自动注射器 / Auto-Injectors](Auto-Injectors)
 
 ## 高级 / Advanced
-- [服务器配置](Server-Config)
 - [模组联动](Compatibility)
-
-## 帮助 / Help
-- [常见问题 FAQ](FAQ)
