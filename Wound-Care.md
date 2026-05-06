@@ -137,7 +137,7 @@ All wound care items are used by **holding right-click** (use animation) and rel
 
 ---
 
-## 配置说明 / Configuration Notes
+## 说明 / Notes
 
 这些物品的治疗效果**不可通过配置文件直接修改**（硬编码在物品类中）。如需调整效果，需要修改源代码或通过 KubeJS 等模组覆写物品行为。  
 The healing effects of these items **cannot be directly modified via config files** (hardcoded in item classes). To adjust effects, you need to modify source code or use mods like KubeJS to override item behavior.
