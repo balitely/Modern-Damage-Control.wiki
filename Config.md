@@ -31,7 +31,7 @@ Modern Damage Control 的配置分为两类 / There are two types of configurati
 
 ### 出血系统 / Bleeding
 
-| 配置项 | 类型 | 默认值 | 中文说明 | English Description |
+| 配置项 (Key) | 类型 (Type) | 默认值 (Default) | 中文说明 | English Description |
 | :--- | :--- | :--- | :--- | :--- |
 | `minorBleedingIntervalTicks` | int | `100` | 轻微出血伤害间隔（20 tick = 1秒） | Interval (ticks) between minor bleeding damage events |
 | `minorBleedingDamagePerLevel` | float | `1.0` | 每级每次伤害 | Damage per level per interval |
@@ -41,7 +41,7 @@ Modern Damage Control 的配置分为两类 / There are two types of configurati
 
 ### 创伤与骨折 / Trauma & Fracture
 
-| 配置项 | 类型 | 默认值 | 中文说明 | English Description |
+| 配置项 (Key) | 类型 (Type) | 默认值 (Default) | 中文说明 | English Description |
 | :--- | :--- | :--- | :--- | :--- |
 | `traumaDamageIntervalTicks` | int | `80` | 严重创伤伤害间隔 | Interval between trauma damage ticks |
 | `traumaDamagePerTick` | float | `1.0` | 每次创伤伤害 | Damage per trauma tick |
@@ -49,13 +49,13 @@ Modern Damage Control 的配置分为两类 / There are two types of configurati
 
 ### 输液效果 / IV Fluids
 
-| 配置项 | 类型 | 默认值 | 中文说明 | English Description |
+| 配置项 (Key) | 类型 (Type) | 默认值 (Default) | 中文说明 | English Description |
 | :--- | :--- | :--- | :--- | :--- |
 | `ivFluidHealMultiplier` | float | `1.0` | 输液治疗量倍率 | Multiplier for IV fluid healing |
 
 ### 钝伤与穿透 / Blunt & Penetration
 
-| 配置项 | 类型 | 默认值 | 中文说明 | English Description |
+| 配置项 (Key) | 类型 (Type) | 默认值 (Default) | 中文说明 | English Description |
 | :--- | :--- | :--- | :--- | :--- |
 | `bluntDamageRatio` | float | `0.2` | 基础钝伤比例（当护甲高于穿透时） | Base blunt damage ratio when armor exceeds penetration |
 | `bluntDamageHalveDistance` | float | `15.0` | 护甲差值每增加此值，钝伤减半 | Extra armor points needed to halve blunt damage ratio |
@@ -65,7 +65,7 @@ Modern Damage Control 的配置分为两类 / There are two types of configurati
 
 ### 耐久损耗 / Durability Loss
 
-| 配置项 | 类型 | 默认值 | 中文说明 | English Description |
+| 配置项 (Key) | 类型 (Type) | 默认值 (Default) | 中文说明 | English Description |
 | :--- | :--- | :--- | :--- | :--- |
 | `durabilityLossBase` | int | `1` | 每次被击中基础损耗 | Base durability loss per hit |
 | `durabilityLossExtraPerPenetration` | float | `0.2` | 每超出穿透值 1 点，额外损耗 | Extra durability loss per point of over-penetration |
@@ -73,7 +73,7 @@ Modern Damage Control 的配置分为两类 / There are two types of configurati
 
 ### 额外最大生命值 / Extra Max Health
 
-| 配置项 | 类型 | 默认值 | 中文说明 | English Description |
+| 配置项 (Key) | 类型 (Type) | 默认值 (Default) | 中文说明 | English Description |
 | :--- | :--- | :--- | :--- | :--- |
 | `playerMaxHealthBonus` | double | `0` | 玩家额外生命值（直接加算） | Flat bonus to player max health |
 | `entityMaxHealthBonus` | object | `{"minecraft:zombie":10.0}` | 为指定实体类型增加生命值，键为注册名 | Flat health bonus per entity type (key = registry name) |
@@ -113,7 +113,7 @@ Each ratio object contains `head`, `chest`, `stomach`, `leftArm`, `rightArm`, `l
 
 ### HUD 界面 / Part Health HUD
 
-| 配置项 | 类型 | 默认值 | 中文说明 | English Description |
+| 配置项 (Key) | 类型 (Type) | 默认值 (Default) | 中文说明 | English Description |
 | :--- | :--- | :--- | :--- | :--- |
 | `enablePartHealthHUD` | bool | `false` | 显示部位血量 HUD | Show part health HUD |
 | `partHealthHUDX` | int | `10` | X 坐标 | X position |
