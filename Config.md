@@ -194,8 +194,8 @@ Define body part Y/X ranges and natural armor (protection without worn armor) fo
 ```
 
 **字段说明 / Fields**:
-- `useArmor` (bool, default true): 是否允许该实体使用本模组的护甲机制（若 false，则伤害不会触发护甲计算）。  
-  Whether the entity uses the mod's armor system (if false, armor is ignored).
+- `useArmor` (bool, default true): 是否允许该实体使用本模组的护甲（若 false，则此实体身穿的护甲会被无视）。  
+  Whether the entity uses the mod's armor (if false , the armor that entity is wearing is ignored).
 - `headHeight` (float[2]): 头部 Y 轴范围 [最小值, 最大值]（相对于实体脚部）。  
   Head Y range [min, max] relative to entity's feet.
 - `bodyHeight` (float[2]): 躯干 Y 轴范围，其中上部 `chestRatio` 比例为胸部，下部为胃部。  
