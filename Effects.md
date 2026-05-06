@@ -124,7 +124,7 @@ Severe trauma effects deal **periodic damage** and apply heavy attribute penalti
 - **射速**（TAA）：-90%（乘算）。 / RPM: -90% multiplicative.
 - **不精准度**（TAA）：五种姿态各 +1.0（加算）。 / Inaccuracy: +1.0 additive.
 - **后坐力**（TACZ）：垂直/水平各 +1.0（加算）。 / Recoil: +1.0 additive.
-- **混乱效果**：每 60 tick 施加 4 秒 confusion。 / Confusion: applies Confusion for 4 seconds every 60 ticks.
+- **反胃效果**：每 60 tick 施加 4 秒 反胃。 / Confusion: applies Nausea for 4 seconds every 60 ticks.
 - **阻止冲刺**。 / Prevents sprinting.
 
 > 眩晕可以被 **眩晕抵抗（Dizziness Resistance）** 完全防止。  
@@ -159,12 +159,12 @@ Severe trauma effects deal **periodic damage** and apply heavy attribute penalti
 #### 6. 咖啡因兴奋 (`caffeine_boost`)
 - **最大耐力**（Stamina）：+10%（乘算）。 / Max stamina: +10% multiplicative.
 - **耐力恢复**（Stamina）：+20%（乘算）。 / Stamina recovery: +20% multiplicative.
-- **副作用**：施加 30 秒混乱（等级 I）。 / Side effect: 30s Confusion I.
+- **副作用**：施加 30 秒反胃（等级 I）。 / Side effect: 30s Nausea I.
 - **持续时间**：240 秒。 / Duration: 240s.
 
 #### 7. 自制咖啡因兴奋 (`homemade_caffeine_boost`)
-- 属性修改同咖啡因，但持续时间 180 秒，混乱 40 秒（等级 0）。  
-  Same attribute modifications, but duration 180s, confusion 40s (amp 0).
+- 属性修改同咖啡因，但持续时间 180 秒，反胃 40 秒（等级 0）。  
+  Same attribute modifications, but duration 180s, Nausea 40s (amp 0).
 
 #### 8. 莫达非尼 (`modafinil_focus`)
 - **开镜速度**（TAA）：-20%（乘算，更快）。 / ADS time: -20% multiplicative.
