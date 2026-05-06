@@ -261,3 +261,4 @@ In `entity_config.json`, set natural armor for zombie:
   }
 }
 ```
+---
