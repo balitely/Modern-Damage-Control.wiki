@@ -11,7 +11,7 @@ All medical kits are used by **holding right-click** (use animation) and releasi
 
 ---
 
-## 📋 物品列表 / Item List
+## 物品列表 / Item List
 
 ### 1. 强生全用途急救包 / Johnson First Aid Kit (`johnson_first_aid_kit`)
 
