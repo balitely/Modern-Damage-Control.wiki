@@ -14,6 +14,7 @@ Wiki 导航 / Navigation
 - [口服药品 / Oral Medication](Oral-Medication)
 - [输液物品 / IV Fluids](IV-and-Injectors)
 - [医疗包 / Medical Kits](Medical-Kits)
+- [自动注射器 / Auto-Injectors](Auto-Injectors)
 
 ## 高级 / Advanced
 - [服务器配置](Server-Config)
