@@ -261,15 +261,3 @@ In `entity_config.json`, set natural armor for zombie:
   }
 }
 ```
-
----
-
-## 常见问题 / FAQ
-
-**Q：穿透值和护甲等级的单位是什么？**  
-A：都是**无单位整数**，通常范围 0~100。它们仅用于差值比较，不是百分比。  
-A: Both are **unitless integers**, typically 0–100. They are used only for comparison, not as percentages.
-
-**Q：为什么我的钻石甲保护等级是 80，但被攻击后还是掉很多血？**  
-A：可能攻击方拥有很高的穿透值（例如狙击枪 `armor_ignore=0.8` 加上玩家属性 20，总穿透 100），则护甲被完全无视。或者受到了钝伤，但钝伤比例可能仍保留了一定伤害。  
-A: The attacker may have high penetration (e.g., sniper with `armor_ignore=0.8` + player attribute 20 = total 100), completely ignoring armor. Or blunt damage still deals some damage.
