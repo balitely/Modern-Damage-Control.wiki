@@ -174,13 +174,3 @@ The HUD shows a simplified body silhouette. Color intensity represents health pe
   The `iv_fluid` effect calls `healAll` to proportionally heal all parts.
 
 ---
-
-## 常见问题 / FAQ
-
-**Q：为什么我修改了 `playerPartHealthRatios` 但没有生效？**  
-A：修改后需要**重新进入世界**或**重启游戏**。比例只会在玩家重生或重新登录时重新计算一次。  
-A: You need to **re-enter the world** or **restart the game**. Ratios are recalculated on player respawn or relog.
-
-**Q：如何在服务器上查看其他玩家的部位血量？**  
-A：作为 OP，使用 `/moderndamage parthealth <玩家名>` 即可。  
-A: As OP, use `/moderndamage parthealth <player name>`.
