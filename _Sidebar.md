@@ -17,4 +17,4 @@ Wiki 导航 / Navigation
 - [自动注射器 / Auto-Injectors](Auto-Injectors)
 
 ## 高级 / Advanced
-- [模组联动](Compatibility)
+- [模组联动 / Compatibility](Compatibility)
