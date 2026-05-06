@@ -222,27 +222,3 @@ Define body part Y/X ranges and natural armor (protection without worn armor) fo
   The name used in `/summon` command is the registry name (e.g., `minecraft:zombie`).
 
 ---
-
-## 常见问题 / FAQ
-
-**Q：我修改了 `armor_properties.json` 但护甲等级没变化？**  
-A：检查 JSON 格式是否正确（可用 [JSONLint](https://jsonlint.com/) 验证），并确保物品的注册名与文件中完全一致。修改后需重启游戏。  
-Check JSON validity, ensure registry names match exactly. Restart game after changes.
-
-**Q：如何让某个实体不受部位血量影响（退回原版伤害）？**  
-A：在 `entity_config.json` 中为该实体设置 `"useArmor": false`，并在主配置中将 `damageModel` 设为 `HARDCORE` 时，该实体会跳过部位血量结算。  
-
-**Q：我想给枪械添加穿透值，应该改哪里？**  
-A：枪械穿透值分为两部分：  
-  - **枪械本身**：在 TACZ 的枪械数据文件中添加 `"armor_ignore": <数值>`（0~1 表示百分比）。  
-  - **玩家属性**：通过主配置文件中的 `penetration` 属性（或使用 `/attribute` 命令）为玩家增加穿透值。  
-  Penetration comes from: (1) the gun itself via TACZ's `armor_ignore` value, (2) player's `penetration` attribute.
-
-**Q：如何完全禁用部位血量系统，只使用护甲和穿透？**  
-A：将主配置中的 `damageModel` 设为 `"SOFT"`，此时护甲和穿透机制仍会计算伤害减免，但不再区分部位血量。  
-Set `damageModel` to `"SOFT"` in main config. Armor and penetration still apply, but part health is disabled.
-
----
-
-**如果仍有疑问，欢迎在 GitHub Issues 中提出。**  
-**If you have further questions, please open an issue on GitHub.**
