@@ -115,7 +115,7 @@ Each ratio object contains `head`, `chest`, `stomach`, `leftArm`, `rightArm`, `l
 
 | 配置项 (Key) | 类型 (Type) | 默认值 (Default) | 中文说明 | English Description |
 | :--- | :--- | :--- | :--- | :--- |
-| `enablePartHealthHUD` | bool | `false` | 显示部位血量 HUD | Show part health HUD |
+| `enablePartHealthHUD` | boolean | `false` | 显示部位血量 HUD | Show part health HUD |
 | `partHealthHUDX` | int | `10` | X 坐标 | X position |
 | `partHealthHUDY` | int | `50` | Y 坐标 | Y position |
 | `partHealthHUDPartScale` | float | `3.0` | 图标缩放倍数 | Icon scale |
