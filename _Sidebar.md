@@ -13,6 +13,7 @@ Wiki 导航 / Navigation
 - [伤口处理类物品 / Wound Care Items](Wound-Care)
 - [口服药品 / Oral Medication](Oral-Medication)
 - [输液物品 / IV Fluids](IV-and-Injectors)
+- [医疗包 / Medical Kits](Medical Kits)
 
 ## 高级 / Advanced
 - [服务器配置](Server-Config)
