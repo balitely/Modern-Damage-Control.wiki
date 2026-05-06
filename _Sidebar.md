@@ -5,13 +5,13 @@ Wiki 导航 / Navigation
 - [配置说明 / Config](Config)
 
 ## 核心机制 / Core Mechanics
-- [部位伤害](Part-Health)
-- [护甲与穿透](Armor-Penetration)
-- [效果系统](Effects)
+- [部位血量系统 / Part Health System](Part-Health)
+- [护甲与穿透系统 / Armor & Penetration System](Armor-Penetration)
+- [效果系统 / Effects System](Effects)
 
 ## 物品列表 / Items
-- [伤口处理](Wound-Care)
-- [口服药品](Oral-Medication)
+- [伤口处理类物品 / Wound Care Items](Wound-Care)
+- [口服药品 / Oral Medication](Oral-Medication)
 - [输液与注射](IV-and-Injectors)
 
 ## 高级 / Advanced
