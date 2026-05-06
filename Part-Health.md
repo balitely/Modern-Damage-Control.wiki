@@ -8,7 +8,7 @@ The part health system distributes a creature's total health across different bo
 
 ---
 
-## 📌 身体部位划分 / Body Parts
+## 身体部位划分 / Body Parts
 
 游戏中共有 **7 个部位**，分为**关键部位**（Vital）和**非关键部位**（Non-Vital）：  
 There are **7 body parts**, divided into **vital** and **non-vital**:
