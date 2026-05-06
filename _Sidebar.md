@@ -12,7 +12,7 @@ Wiki 导航 / Navigation
 ## 物品列表 / Items
 - [伤口处理类物品 / Wound Care Items](Wound-Care)
 - [口服药品 / Oral Medication](Oral-Medication)
-- [输液物品 / IV Fluids](IV-and-Injectors)
+- [输液物品 / IV Fluids](IV-Fluids)
 - [医疗包 / Medical Kits](Medical-Kits)
 - [自动注射器 / Auto-Injectors](Auto-Injectors)
 
