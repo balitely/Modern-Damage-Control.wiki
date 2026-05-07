@@ -44,23 +44,23 @@ Fracture effects modify entity attributes via **attribute modifiers**, with infi
 
 #### 3. 左臂骨折 (`left_arm_fracture`)
 - **近战伤害**：-15%（乘算）。 / Melee damage: -15% (multiplicative).
-- **换弹速度**（TAA）：+20%（乘算，更慢）。 / Reload speed (TAA): +20% multiplicative (slower).
-- **不精准度**（TAA）：五种姿态各 +0.2（加算）。 / Inaccuracy (TAA): +0.2 additive for all five stances.
-- **后坐力**（TACZ）：垂直/水平各 +0.2（加算）。 / Recoil (TACZ): +0.2 additive for vertical/horizontal.
+- **换弹速度**（TAA）：+20%（乘算，更慢）。 / Reload speed: +20% multiplicative (slower).
+- **不精准度**（TAA）：五种姿态各 +0.2（加算）。 / Inaccuracy: +0.2 additive for all five stances.
+- **后坐力**（TACZ）：垂直/水平各 +0.2（加算）。 / Recoil: +0.2 additive for vertical/horizontal.
 - **额外**：偶尔触发疼痛效果（约 0.2% 概率每 tick，持续 1~3 秒）。  
   Extra: Occasionally triggers pain (~0.2% chance per tick, duration 1–3s).
 
 #### 4. 右臂骨折 (`right_arm_fracture`)
 - **近战伤害**：-20%（乘算）。 / Melee damage: -20% multiplicative.
-- **开镜速度**（TAA）：+20%（乘算，更慢）。 / ADS time (TAA): +20% multiplicative.
-- **不精准度**（TAA）：五种姿态各 +0.15（加算）。 / Inaccuracy (TAA): +0.15 additive.
-- **后坐力**（TACZ）：垂直/水平各 +0.2（加算）。 / Recoil (TACZ): +0.2 additive.
+- **开镜速度**（TAA）：+20%（乘算，更慢）。 / ADS time: +20% multiplicative.
+- **不精准度**（TAA）：五种姿态各 +0.15（加算）。 / Inaccuracy: +0.15 additive.
+- **后坐力**（TACZ）：垂直/水平各 +0.2（加算）。 / Recoil: +0.2 additive.
 - **额外**：偶尔触发疼痛（概率同左臂）。 / Extra: Occasionally triggers pain (same probability).
 
 #### 5. 左腿骨折 (`left_leg_fracture`)
 - **移动速度**：-15%（乘算）。 / Movement speed: -15% multiplicative.
-- **移动速度（TAA）**：-3%（乘算）。 / Move speed (TAA): -3% multiplicative.
-- **最大耐力**（Stamina）：-20%（乘算）。 / Max stamina (Stamina): -20% multiplicative.
+- **移动速度（TAA）**：-3%（乘算）。 / Move speed: -3% multiplicative.
+- **最大耐力**（Stamina）：-20%（乘算）。 / Max stamina: -20% multiplicative.
 - **耐力恢复**（Stamina）：-20%（乘算）。 / Stamina recovery: -20% multiplicative.
 - **阻止冲刺**。 / Prevents sprinting.
 - **额外**：偶尔触发疼痛（概率 0.2%）。 / Extra: Occasionally triggers pain (0.2%).
@@ -68,13 +68,17 @@ Fracture effects modify entity attributes via **attribute modifiers**, with infi
 #### 6. 右腿骨折 (`right_leg_fracture`)
 - 属性修改同左腿骨折。 / Same attribute modifications as left leg fracture.
 
-#### 7–10. 已固定效果 (Splinted)：
-固定后的效果数值为骨折时的一半：
-- **近战伤害**：-7.5% / -10% → -7.5% / -10% (对应左右臂)
-- **移动速度**：-7.5%
-- **换弹/开镜/后坐力/不精准度**：均为骨折时的一半
-- **耐力相关**：-10%（最大耐力）和 -10%（恢复速度）
-- Splinted effects have half the penalties of fractures.
+固定后的效果数值为骨折时的一半：  
+Splinted effects have half the penalties of fractures:
+
+- **近战伤害**：-7.5%（左臂）/ -10%（右臂）→ 骨折时的一半。  
+  **Melee damage**: -7.5% (left arm) / -10% (right arm) → half of fracture penalties.
+- **移动速度**：-7.5%（骨折时为 -15%）。  
+  **Movement speed**: -7.5% (fracture gives -15%).
+- **换弹/开镜/后坐力/不精准度**：均为骨折时的一半。  
+  **Reload / ADS / recoil / inaccuracy**: half of fracture values.
+- **耐力相关**：最大耐力 -10%（骨折时为 -20%），耐力恢复速度 -10%（骨折时为 -20%）。  
+  **Stamina-related**: max stamina -10% (fracture -20%), stamina recovery -10% (fracture -20%).
 
 #### 11–14. 严重创伤 (Trauma)
 
@@ -97,15 +101,15 @@ Severe trauma effects deal **periodic damage** and apply heavy attribute penalti
 
 #### 15. 疲劳 (`fatigue`)
 - **移动速度**：-5%（乘算）。 / Movement speed: -5% multiplicative.
-- **移动速度（TAA）**：-1%（乘算）。 / Move speed (TAA): -1% multiplicative.
+- **移动速度（TAA）**：-1%（乘算）。 / Move speed: -1% multiplicative.
 - **最大耐力**（Stamina）：-10%（乘算）。 / Max stamina: -10% multiplicative.
 - **耐力恢复**（Stamina）：-35%（乘算）。 / Stamina recovery: -35% multiplicative.
 
 #### 16. 疼痛 (`pain`)
 - **移动速度**：-40%（乘算）。 / Movement speed: -40% multiplicative.
 - **攻击速度**：-50%（乘算）。 / Attack speed: -50% multiplicative.
-- **移动速度（TAA）**：-10%（乘算）。 / Move speed (TAA): -10% multiplicative.
-- **开镜速度**（TAA）：+50%（乘算，更慢）。 / ADS time (TAA): +50% multiplicative.
+- **移动速度（TAA）**：-10%（乘算）。 / Move speed: -10% multiplicative.
+- **开镜速度**（TAA）：+50%（乘算，更慢）。 / ADS time: +50% multiplicative.
 - **换弹速度**（TAA）：+100%（乘算，更慢）。 / Reload speed: +100% multiplicative.
 - **射速**（TAA）：-50%（乘算）。 / RPM (TAA): -50% multiplicative.
 - **不精准度**（TAA）：五种姿态各 +0.5（加算）。 / Inaccuracy: +0.5 additive.
@@ -119,7 +123,7 @@ Severe trauma effects deal **periodic damage** and apply heavy attribute penalti
 #### 17. 眩晕 (`dizziness`)
 - **移动速度**：-60%（乘算）。 / Movement speed: -60% multiplicative.
 - **攻击速度**：-90%（乘算）。 / Attack speed: -90% multiplicative.
-- **移动速度（TAA）**：-12%（乘算）。 / Move speed (TAA): -12% multiplicative.
+- **移动速度（TAA）**：-12%（乘算）。 / Move speed: -12% multiplicative.
 - **换弹速度**（TAA）：+200%（乘算，更慢）。 / Reload speed: +200% multiplicative.
 - **射速**（TAA）：-90%（乘算）。 / RPM: -90% multiplicative.
 - **不精准度**（TAA）：五种姿态各 +1.0（加算）。 / Inaccuracy: +1.0 additive.
@@ -176,7 +180,7 @@ Severe trauma effects deal **periodic damage** and apply heavy attribute penalti
 
 #### 9. 肾上腺素 (`epinephrine_boost`)
 - **移动速度**：+20%（乘算）。 / Movement speed: +20% multiplicative.
-- **移动速度（TAA）**：+20%（乘算）。 / Move speed (TAA): +20% multiplicative.
+- **移动速度（TAA）**：+20%（乘算）。 / Move speed: +20% multiplicative.
 - **近战伤害**：+20%（乘算）。 / Melee damage: +20% multiplicative.
 - **开镜速度**（TAA）：-20%（乘算）。 / ADS time: -20% multiplicative.
 - **不精准度**（TAA）：-0.2 加算。 / Inaccuracy: -0.2 additive.
