@@ -17,8 +17,8 @@ Modern Damage Control supports integration with several mods, providing addition
     Some effects modify recoil attributes provided by **TACZ Attributes** (`ads_vertical_recoil` and `ads_horizontal_recoil`), affecting gun handling.
 - **需要安装的模组 / Required Mods**：
   - [TACZ Attributes](https://www.curseforge.com/minecraft/mc-mods/tacz-attributes)
-- **不安装的后果 / If Missing**：枪械穿透值不会生效（仍可通过玩家属性增加穿透）；后坐力修改无效，但不影响其他效果。  
-  Gun penetration will not apply (can still be added via player attributes); recoil modifications will have no effect.
+- **不安装的后果 / If Missing**：后坐力修改无效，但不影响其他效果。  
+  Recoil modifications will have no effect.
 
 ---
 
