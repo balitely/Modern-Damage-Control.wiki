@@ -35,8 +35,8 @@ All oral medications are used by **holding right-click** (use animation) and rel
   50 ticks (2.5 seconds).
 - **效果 / Effect**：给予 **止痛（Pain Suppression）** 效果，持续 240 秒。  
   Applies **Pain Suppression** for 240 seconds.
-- **副作用 / Side Effect**：施加 10 秒 **饥饿 IV** 和 10 秒 **混乱 IV**（等级 4）。  
-  Applies 10 seconds of **Hunger IV** and 10 seconds of **Confusion IV**.
+- **副作用 / Side Effect**：施加 10 秒 **饥饿 IV** 和 10 秒 **反胃 IV**（等级 4）。  
+  Applies 10 seconds of **Hunger IV** and 10 seconds of **Nausea IV**.
 - **耐久 / Durability**：4 点耐久。每次使用消耗 1 点耐久。  
   4 durability. Each use consumes 1 durability.
 - **修复 / Repair**：无法修复。  
@@ -76,8 +76,8 @@ All oral medications are used by **holding right-click** (use animation) and rel
   Applies **Caffeine Boost** for 240 seconds.
   - 最大耐力（Stamina）：+10%（乘算） / Max stamina: +10% multiplicative
   - 耐力恢复：+20%（乘算） / Stamina recovery: +20% multiplicative
-- **副作用 / Side Effect**：施加 30 秒 **混乱 I**。  
-  Applies 30 seconds of **Confusion I**.
+- **副作用 / Side Effect**：施加 30 秒 **反胃 I**。  
+  Applies 30 seconds of **Nausea I**.
 - **耐久 / Durability**：12 点耐久。每次使用消耗 1 点耐久。  
   12 durability. Each use consumes 1 durability.
 - **修复 / Repair**：无法修复。  
@@ -94,8 +94,8 @@ All oral medications are used by **holding right-click** (use animation) and rel
 - **效果 / Effect**：给予 **自制咖啡因兴奋（Homemade Caffeine Boost）** 效果，持续 180 秒。  
   Applies **Homemade Caffeine Boost** for 180 seconds.
   - 属性修改同咖啡因片 / Same attribute modifications as caffeine pill
-- **副作用 / Side Effect**：施加 40 秒 **混乱 0**（等级 0，较弱）。  
-  Applies 40 seconds of **Confusion 0** (weaker).
+- **副作用 / Side Effect**：施加 40 秒 **反胃 0**（等级 0，较弱）。  
+  Applies 40 seconds of **Nausea 0** (weaker).
 - **耐久 / Durability**：8 点耐久。每次使用消耗 1 点耐久。  
   8 durability. Each use consumes 1 durability.
 - **修复 / Repair**：无法修复。  
