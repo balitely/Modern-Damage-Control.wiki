@@ -18,14 +18,12 @@ Wiki 导航 / Navigation
 ## 物品列表 / Items
 - [伤口处理类物品 / Wound Care Items](Wound-Care)
 - [口服药品 / Oral Medication](Oral-Medication)
-- [输液与注射](IV-and-Injectors)
+- [输液物品 / IV Fluids](IV-Fluids)
+- [医疗包 / Medical Kits](Medical-Kits)
+- [自动注射器 / Auto-Injectors](Auto-Injectors)
 
 ## 高级 / Advanced
-- [服务器配置](Server-Config)
-- [模组联动](Compatibility)
-
-## 帮助 / Help
-- [常见问题 FAQ](FAQ)
+- [模组联动 / Compatibility](Compatibility)
 
 *本 Wiki 采用中英文混合编写，中文在前，英文在后，方便不同语言玩家对照阅读。*  
 *This wiki is written bilingually (Chinese + English) for easy reference.*
