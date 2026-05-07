@@ -48,8 +48,8 @@ All auto-injectors are used by **holding right-click** (use animation) and relea
   20 ticks (1 second).
 - **效果 / Effect**：给予 **止痛（Pain Suppression）** 效果，持续 300 秒（5 分钟）。  
   Applies **Pain Suppression** for 300 seconds (5 minutes).
-- **副作用 / Side Effect**：施加 10 秒 **混乱 IX**（等级 9）和 10 秒 **饥饿 IX**（等级 9）。  
-  Applies 10 seconds of **Confusion IX** and 10 seconds of **Hunger IX**.
+- **副作用 / Side Effect**：施加 10 秒 **反胃 IX**（等级 9）和 10 秒 **饥饿 IX**（等级 9）。  
+  Applies 10 seconds of **Nausea IX** and 10 seconds of **Hunger IX**.
 - **消耗 / Consumption**：一次性使用，物品消失。  
   Single-use; item is consumed.
 - **堆叠 / Stacking**：最大堆叠 16 个。  
